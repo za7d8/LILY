@@ -2,7 +2,7 @@
 LILY is an interactive 3D generative flower visualization built using HTML, JavaScript, and WebGL. It transforms thousands of procedurally generated points into detailed, realistic-looking lilies. Features smooth animations, dynamic lighting, and interactive mouse-controlled movement.🌸 LILY — Interactive 3D Generative Flower
 
 An artistic, browser-based 3D flower visualization built with HTML, JavaScript, and WebGL. Lily creates a detailed composition of blooming flowers using thousands of procedurally generated points and connecting lines, brought to life with subtle animations, dynamic lighting, and interactive camera movement.
-#
+
 
 # FEATURES 
 
@@ -14,7 +14,7 @@ An artistic, browser-based 3D flower visualization built with HTML, JavaScript, 
 - Real-time WebGL rendering
 - Minimalist black background for an immersive visual experience
 - Pause and resume animation using the Space key
-#
+
 
 # TECHNOLOGIES 
 
@@ -22,7 +22,7 @@ An artistic, browser-based 3D flower visualization built with HTML, JavaScript, 
 - JavaScript
 - WebGL
 - GLSL Shaders
-#
+
 
 # GETTING STARTED 
 
